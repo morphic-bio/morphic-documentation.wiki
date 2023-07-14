@@ -67,7 +67,9 @@ method was used to dissociated the cells (If any).
 
 ### Sequence file
 
-
+For datasets which generate transcriptomics/genomics data, this tab collects the information related to the attributes of the
+different sequence files. These attributes are then used to understand the content of the file; fields such as `type of read`
+(read 1, read 2, Index 1) and `lane index`.
 
 ## How to fill the spreadsheet: An example
 
@@ -108,7 +110,13 @@ K-->M
 As we can observe in the diagram, we start from a single parental cell line, and 2 different sets of knockout strategies
 are applied; from these products, several clones are created and a few are selected, creating 2 branches:
 - A branch with 2 clones selected that underwent the expression alteration strategy number 1
-- A branch with only 1 clone selected that underwent the expression 
+- A branch with only 1 clone selected that underwent the expression alteration strategy number 2
+
+Each of these clones underwent an alternative differentiation protocol, resulting in the `differentiated cell lines` at
+the end of the graph. 
+
+From here, although not represented, the experiment can go through a transcriptomics route (Library preparation --> sequence files)
+or any other path, e.g. lipidomics.
 
 ### What are IDs and what are they used for
 
