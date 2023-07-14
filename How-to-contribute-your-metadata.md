@@ -8,8 +8,8 @@ This document is an in-depth walkthrough for filling out the metadata spreadshee
 
 ## What is in this document?
 
-* How we capture experimental designs
-* How to fill the spreadsheet: an example
+* [How we capture experimental designs](#how-we-capture-experimental-designs)
+* [How to fill the spreadsheet: an example](#how-to-fill-the-spreadsheet-an-example)
 * Understanding the spreadsheet
   * What each column tells you about the field
   * What are IDs and how are they used
