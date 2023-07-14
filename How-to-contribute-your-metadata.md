@@ -100,9 +100,15 @@ B-->J
 C-->K
 E-->K
 
-
+J-->H
+K-->L
+K-->M
 ```
 
+As we can observe in the diagram, we start from a single parental cell line, and 2 different sets of knockout strategies
+are applied; from these products, several clones are created and a few are selected, creating 2 branches:
+- A branch with 2 clones selected that underwent the expression alteration strategy number 1
+- A branch with only 1 clone selected that underwent the expression 
 
 ### What are IDs and what are they used for
 
