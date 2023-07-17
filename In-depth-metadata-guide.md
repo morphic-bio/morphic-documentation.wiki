@@ -9,7 +9,6 @@ This document is an in-depth walkthrough for filling out the metadata spreadshee
 ## What is in this document?
 
 * [How we capture experimental designs](#how-we-capture-experimental-designs)
-* [How to fill the spreadsheet: an example](#how-to-fill-the-spreadsheet-an-example)
 * Understanding the spreadsheet
   * What each column tells you about the field
   * What are IDs and how are they used
@@ -71,52 +70,6 @@ For datasets which generate transcriptomics/genomics data, this tab collects the
 different sequence files. These attributes are then used to understand the content of the file; fields such as `type of read`
 (read 1, read 2, Index 1) and `lane index`.
 
-## How to fill the spreadsheet: An example
-
-For this scenario, we will create an arbitrary single-cell RNA-Seq experiment. First, we need to think about the layout
-of the experiment. We start with the parental cell line, and work down from there:
-
-```mermaid
-graph LR;
-A[KOLF2.1J];
-B[kolf2_knockout1_cloneA];
-C[kolf2_knockout1_cloneB];
-E[kolf2_knockout2_cloneB];
-F(Expression alteration strategy 1);
-G(Expression alteration strategy 2);
-J(Differentiation protocol A);
-K(Differentiation protocol B)
-H[kolf2_knockout1_cloneA_differentiationA]
-L[kolf2_knockout1_cloneB_differentiationB]
-M[kolf2_knockout2_cloneB_differentiationB]
-
-
-A-->F
-A-->G
-
-F-->B
-F-->C
-G-->E
-
-B-->J
-C-->K
-E-->K
-
-J-->H
-K-->L
-K-->M
-```
-
-As we can observe in the diagram, we start from a single parental cell line, and 2 different sets of knockout strategies
-are applied; from these products, several clones are created and a few are selected, creating 2 branches:
-- A branch with 2 clones selected that underwent the expression alteration strategy number 1
-- A branch with only 1 clone selected that underwent the expression alteration strategy number 2
-
-Each of these clones underwent an alternative differentiation protocol, resulting in the `differentiated cell lines` at
-the end of the graph. 
-
-From here, although not represented, the experiment can go through a transcriptomics route (Library preparation --> sequence files)
-or any other path, e.g. lipidomics.
 
 ### What are IDs and what are they used for
 
