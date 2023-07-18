@@ -9,10 +9,9 @@ This document is an in-depth walkthrough for filling out the metadata spreadshee
 ## What is in this document?
 
 * [How we capture experimental designs](#how-we-capture-experimental-designs)
-* Understanding the spreadsheet
-  * What each column tells you about the field
-  * What are IDs and how are they used
-  * Using IDs to link entities
+* [Understanding the spreadsheet](#understanding-the-spreadsheet)
+  * [What each column tells you about the field](#what-each-column-tells-you-about-the-field)
+  * [What are IDs: Defining materials, protocols and provenance](#what-are-ids-defining-materials-protocols-and-provenance)
 
 
 ## How we capture experimental designs
@@ -71,7 +70,26 @@ different sequence files. These attributes are then used to understand the conte
 (read 1, read 2, Index 1) and `lane index`.
 
 
-### What are IDs and what are they used for
+## Understanding the spreadsheet
+
+In this section, we will go into detail into how to interpret the spreadsheet.
+
+### What each column tells you about the field
+
+Each of the columns of the metadata spreadsheet aims to be self-explanatory; if you find out that that's not the case,
+please contact us and we will do our best to improve the description we provide for the field.
+
+![img_3.png](assets/column_spreadsheet.png)
+
+Each of the rows is used for a different thing:
+1. Row 1: User friendly name of the field. This should be a short title for the attribute the rows below need to describe.
+2. Row 2: Short description of the field.
+3. Row 3: Guidelines. This should include, when necessary, a list of the controlled vocabulary used, examples, and other important directions when filling out the field.
+4. Row 4: Programmatic name of the field. As a contributor, you don't need to worry about this row: this is later used to import the spreadsheet and ensure the fields map to the JSON metadata schema.
+5. Row 5: This is a separator row. Nothing will be extracted from this row.
+6. Rows 6+: This is where the information is extracted. Please fill each row as a separate entity.
+
+### What are IDs: Defining materials, protocols and provenance
 
 The word ID is repeated on almost all the tabs in the metadata spreadsheet. In the context of metadata gathering, there is
 an important distinction to make here: an ID refers to a unique ID within the dataset to which certain attributes are associated.

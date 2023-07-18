@@ -1,9 +1,10 @@
 # Step-by-step contribution guideline
 
-## TOC
-
-* [Preparing the metadata](#preparing-the-metadata)
-* [Modelling the assay into the spreadsheet](#modelling-the-experiment-into-the-spreadsheet)
+## What is in this document?
+1. [Preparing the metadata](#preparing-the-metadata)
+2. [Modelling the assay into the spreadsheet](#modelling-the-experiment-into-the-spreadsheet)
+3. [Uploading the data](#uploading-the-data)
+4. [Finishing the contribution process](#finishing-the-contribution-process)
 
 ## Preparing the metadata
 
@@ -58,7 +59,7 @@ In this section, we are going to fill out a spreadsheet based on the information
 
 ![spreadsheet_1](assets/spreadsheet_guide_1.png)
 
-We will start with filling out overall details about the dataset. This is the first tab that you will find in a dataset,
+We will start with filling out overall details about the dataset. This is the first tab that you will find in the spreadsheet,
 and collects general attributes regarding naming, description, point of contact, etc. For this tab, please **fill only
 one row**. If you have more than one dataset, please fill out different spreadsheets, using the same IDs for biomaterials
 that are shared.
@@ -101,6 +102,23 @@ but note that the protocol can be shared amongst datasets.
 With this, we have successfully filled out a metadata spreadsheet and modelled an experiment, which would be to be uploaded into MorPhiC.
 The next step is to prepare the data and upload it, alongside the metadata spreadsheet we just filled, into the upload area you were provided.
 
-For more details about the data upload, please refer to the [How to upload data](how-to-upload-data-to-an-upload-area-using-morphic-util.md)
+
+## Uploading the data
+
+At this point, you should have been given an upload area identifier and credentials; if not, please <a href="mailto:enrique@ebi.ac.uk">email us</a>.
+Once the data and metadata has been prepared, the next step is to upload the spreadsheet and the files to the upload area.
+
+Please **upload everything to the root of the upload area**. 
+
+For more details about the data upload process, please refer to the [How to upload data](how-to-upload-data-to-an-upload-area-using-morphic-util.md)
 guidelines.
+
+
+## Finishing the contribution process
+
+Once your data and metadata is uploaded, please contact us to notify about it, including the short label of your dataset.
+
+After notification, the data and metadata will go through QC and validation, and we will notify you if we find any issue
+in the data or the metadata.
+
 

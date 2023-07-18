@@ -5,16 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f1d23e5e-047d-4247-8454-900641829b34" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Step-by-step-contribution.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/spreadsheet_guide_1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/spreadsheet_guide_2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/spreadsheet_guide_3.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/spreadsheet_guide_4.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/spreadsheet_guide_5.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/spreadsheet_guide_6.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Contributor-guides.md" beforeDir="false" afterPath="$PROJECT_DIR$/Contributor-guides.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/How-to-contribute-your-metadata.md" beforeDir="false" afterPath="$PROJECT_DIR$/In-depth-metadata-guide.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/In-depth-metadata-guide.md" beforeDir="false" afterPath="$PROJECT_DIR$/In-depth-metadata-guide.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Step-by-step-contribution.md" beforeDir="false" afterPath="$PROJECT_DIR$/Step-by-step-contribution.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
