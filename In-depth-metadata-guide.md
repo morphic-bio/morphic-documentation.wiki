@@ -23,7 +23,7 @@ a tailored version of the spreadsheet that, while adhering to the metadata schem
 A description of each of the tabs is given below:
 
 ### Dataset
-This is the general information about the user's dataset. **PLACEHOLDER LINK TO MD READABLE**. We define a dataset as a minimal collection of data and metadata:
+This is the general information about the user's dataset. We define a dataset as a minimal collection of data and metadata:
 * That shares a unique set of Data Usage restrictions, as defined by the [Data Use Ontology](https://www.ebi.ac.uk/ols/ontologies/duo) (DUO) under `data use modifier`
 * That utilises a single parental cell line (e.g. KOLF2.1J)
 * That uses a single type of biomaterial (iPSCs, hESCs, Organoid, Embryoid body)
