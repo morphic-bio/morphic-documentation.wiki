@@ -15,7 +15,7 @@ by creating a new row and filling out the details.
 After registering your dataset, an upload area will be created for you, but before you start uploading the data, we need
 to prepare the metadata. An example spreadsheet to fill out can be found [here](MVP_Morphic_metadata_spreadsheet.xlsx)
 
-If you have any doubt about the definition of a dataset, please look at the [dataset subsection](In-depth-metadata-guide.md#dataset)
+If you have any doubt about the definition of a dataset, please look at the [dataset subsection](In-depth-metadata-guide#dataset)
 in the in-depth metadata guide.
 
 ## Preparing the experimental metadata
@@ -108,7 +108,7 @@ Once the data and metadata has been prepared, the next step is to upload the spr
 
 Please **upload everything to the root of the upload area**.
 
-For more details about the data upload process, please refer to the [How to upload data](How-to-upload-data-to-an-upload-area-using-morphic-util.md)
+For more details about the data upload process, please refer to the [How to upload data](How-to-upload-data-to-an-upload-area-using-morphic-util)
 guidelines.
 
 
