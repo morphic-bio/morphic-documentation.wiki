@@ -103,7 +103,7 @@ The next step is to prepare the data and upload it, alongside the metadata sprea
 
 ## Uploading the data
 
-At this point, you should have been given an upload area identifier and credentials; if not, please <a href="mailto:enrique@ebi.ac.uk">email us</a>.
+At this point, you should have been given an upload area identifier and credentials; if not, please [contact us via slack](https://morphicconsortium.slack.com/archives/C05HVCSU8F7).
 Once the data and metadata has been prepared, the next step is to upload the spreadsheet and the files to the upload area.
 
 Please **upload everything to the root of the upload area**.
