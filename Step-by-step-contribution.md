@@ -68,7 +68,7 @@ or any other path, e.g. lipidomics.
 ## Modelling the experiment into the spreadsheet
 
 In this section, we are going to fill out a spreadsheet based on the information above. The spreadsheet can be obtained
-here: 
+here: [Pre-filled spreadsheet](Morphic_metadata_spreadsheet_prefilled.xlsx)
 
 ![spreadsheet_2](assets/spreadsheet_guide_2.png)
 

@@ -6,8 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="f1d23e5e-047d-4247-8454-900641829b34" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/In-depth-metadata-guide.md" beforeDir="false" afterPath="$PROJECT_DIR$/In-depth-metadata-guide.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Step-by-step-contribution.md" beforeDir="false" afterPath="$PROJECT_DIR$/Step-by-step-contribution.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
