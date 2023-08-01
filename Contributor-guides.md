@@ -1,5 +1,4 @@
 Guides useful for those wanting to contribute to MorPhic.
 
-* [[Step by step contribution]]
+* [[MorPhiC Data Contribution Guide]]
 * [[How to upload data to an upload area using morphic util]]
-* [[In depth metadata guide]]
