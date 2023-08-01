@@ -89,7 +89,7 @@ The spreadsheet, along with the data files, makes up the dataset uploaded to you
 
 To upload your dataset, you will need the morphic-util command-line tool.
 
-You will use the  user credentials and an upload area set up from Step 1. Follow the morphic-util [Dataset upload instructions](How-to-upload-data-to-an-upload-area-using-morphic-util.md) to upload:
+You will use the  user credentials and an upload area set up from Step 1. Follow the morphic-util [Dataset upload instructions](How-to-upload-data-to-an-upload-area-using-morphic-util) to upload:
 
 * Your data files
 * A filled out metadata spreadsheet
