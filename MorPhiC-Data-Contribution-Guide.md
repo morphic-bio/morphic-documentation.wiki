@@ -1,6 +1,6 @@
 # MorPhiC Data Contribution Guide
 
-1. [Registering your dataset](#1-register-your-study)
+1. [Registering your study](#1-register-your-study)
 2. [Fill out metadata spreadsheet](#2-fill-out-metadata-spreadsheet)
    1. [Example study and metadata](#21-example-study-and-metadata-organisation)
 3. [Upload the dataset](#upload-the-dataset)
@@ -21,7 +21,7 @@ A dataset upload area will be created for you, and we will send out login detail
 
 In addition to uploading the dataset generated from your study, you are required to supply experimental metadata and protocols.
 
-A metadata spreadsheet template is available to download and needs to be populated with metadata about your dataset.
+A [metadata spreadsheet template](MVP_Morphic_metadata_spreadsheet.xlsx) is available to download and needs to be populated with metadata about your dataset.
 
 The spreadsheet is designed to capture information at the level of:
 * Cell line
