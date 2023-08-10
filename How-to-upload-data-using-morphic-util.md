@@ -1,5 +1,3 @@
-# Dataset upload instructions
-
 ## Requirements
 
 `morphic-util` is a command line based tool that assists with data upload to MorPhic DRACC AWS S3 storage. To be able to use `morphic-util` you will need:

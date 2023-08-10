@@ -1,4 +1,4 @@
-1. [Registering your study](#1-register-your-study)
+1. [Register your study](#1-register-your-study)
 2. [Fill out metadata spreadsheet](#2-fill-out-metadata-spreadsheet)
    1. [Example study and metadata](#21-example-study-and-metadata-organisation)
 3. [Upload the dataset](#upload-the-dataset)
