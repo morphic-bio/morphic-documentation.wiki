@@ -1,4 +1,6 @@
-## Prerequisites
+# Dataset upload instructions
+
+## Requirements
 
 `morphic-util` is a command line based tool that assists with data upload to MorPhic DRACC AWS S3 storage. To be able to use `morphic-util` you will need:
 
@@ -6,7 +8,7 @@
 1. Basic knowledge of how to navigate the command line and run commands in a terminal, e.g. `cd`, `ls`, `pwd`
 1. AWS Cognito administrator username and password
 
-If you are missing any of the prerequisites above, please contact the MorPhic DRACC helpdesk for guidance. 
+If you are missing any of the prerequisites above, please contact the MorPhic DRACC helpdesk at helpdesk@morphic.bio or on the dedicated [slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7). 
 
 ## Installation
 
@@ -14,13 +16,13 @@ If you are missing any of the prerequisites above, please contact the MorPhic DR
 
 Check that you have Python 3 installed by opening a terminal and running the following command:
 
-```
+```bash
 which python3
 ```
 
 It should return the location of your Python 3 installation e.g.
 
-```
+```bash
 /path/to/bin/python3
 ```
 
@@ -52,8 +54,6 @@ sudo pip3 install morphic-util
 
 You will then be prompted for your system password. If this succeeds continue to the [configuration](#configuration) section below.
 
-You can now continue with configuring the tool.
-
 ## Configuration
 
 The first time you use the tool it will need to be configured. The configuration creates an AWS profile called `morphic-util` that will give you the appropriate permissions to upload to your upload area. 
@@ -61,7 +61,7 @@ The first time you use the tool it will need to be configured. The configuration
 To configure use the following command with the `AWS Cognito admin username` and `AWS cognito password` that you have obtained from your DRACC administrator
 
 ```
-morphic-util config <AWS COGNITO USERNAME> <AWS COGNITO PASSWORD>
+morphic-util config AWS_USERNAME AWS_PASSWORD
 ```
 
 This would look something like:
@@ -163,9 +163,9 @@ _* If there are sub-directories within a folder these will be ignored so please 
 
 _* If there are file names with space(s) these should be quoted for any command, for example `morphic-util upload 'a file name' 'another file'`._
 
-## Help!
+## Help and feedback
 
-If you have any issues with uploading files or using the morphic-util tool, please email the MorPhic DRACC helpdesk for assistance.
+If you have any issues with uploading files or using the morphic-util tool, or wish to discuss more options for transfer of data, please contact the MorPhic DRACC helpdesk at helpdesk@morphic.bio or on the dedicated [Slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7).
 
 ## Updating the tool
 
