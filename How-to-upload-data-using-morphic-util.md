@@ -6,7 +6,7 @@
 
 1. Python3 installed on your computer
 1. Basic knowledge of how to navigate the command line and run commands in a terminal, e.g. `cd`, `ls`, `pwd`
-1. AWS Cognito administrator username and password
+1. AWS username and password, provided to you by the DRACC team
 
 If you are missing any of the prerequisites above, please contact the MorPhic DRACC helpdesk at helpdesk@morphic.bio or on the dedicated [slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7). 
 
@@ -56,9 +56,10 @@ You will then be prompted for your system password. If this succeeds continue to
 
 ## Configuration
 
-The first time you use the tool it will need to be configured. The configuration creates an AWS profile called `morphic-util` that will give you the appropriate permissions to upload to your upload area. 
+You will need to configure the morphic-util tool the first time you use it.
+The configuration creates an AWS profile called **morphic-util** that will give you the appropriate permissions to upload to your upload area.
 
-To configure use the following command with the `AWS Cognito admin username` and `AWS cognito password` that you have obtained from your DRACC administrator
+To configure your morphic-util tool, use the following command with the AWS username and password that you have obtained from your DRACC administrator.
 
 ```
 morphic-util config AWS_USERNAME AWS_PASSWORD
