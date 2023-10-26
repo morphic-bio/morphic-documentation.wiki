@@ -4,7 +4,7 @@
 3. [Upload the dataset](#upload-the-dataset)
 4. [Feedback on the process](#feedback-on-the-process)
 
-## 1. Register your study
+## 1. Register your study now- this is test
 
 The [Morphic studies list](https://docs.google.com/spreadsheets/d/1rrnZigsSrMFKggM3KytHlRc80GtAV6kvZUqPGvrUw5w/edit#gid=0) contains a record of all MorPhiC studies that will generate datasets. The list is being updated by the MorPhiC Data Production Centres (DPC).
 
