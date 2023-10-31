@@ -1,10 +1,11 @@
 1. [Register your study](#1-register-your-study)
 2. [Fill out metadata spreadsheet](#2-fill-out-metadata-spreadsheet)
    1. [Example study and metadata](#21-example-study-and-metadata-organisation)
-3. [Upload the dataset](#upload-the-dataset)
-4. [Feedback on the process](#feedback-on-the-process)
+3. [Share the protocols](#3-share-the-protocols) 
+4. [Upload the dataset](#upload-the-dataset)
+5. [Feedback on the process](#feedback-on-the-process)
 
-## 1. Register your study now- this is test
+## 1. Register your study now
 
 The [Morphic studies list](https://docs.google.com/spreadsheets/d/1rrnZigsSrMFKggM3KytHlRc80GtAV6kvZUqPGvrUw5w/edit#gid=0) contains a record of all MorPhiC studies that will generate datasets. The list is being updated by the MorPhiC Data Production Centres (DPC).
 
@@ -12,7 +13,7 @@ When you (as a member of a DPC) have a new study, enter it in the studies list a
 
 As soon as a dataset for one of your studies is ready to upload, notify the MorPhiC data team at [helpdesk@morphic.bio](mailto:helpdesk@morphic.bio) or on the dedicated [Slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7).
 
-A dataset upload area will be created for you, and we will send out login details (to be used in Step 3).
+A dataset upload area will be created for you, and we will send out login details (to be used in Step 4).
 
 
 ## 2. Fill out metadata spreadsheet
@@ -27,12 +28,11 @@ The spreadsheet is designed to capture information at the level of:
 * Expression Alteration strategy
 * Library prep
 * Sequence files
-* Protocols
 
 To understand how the metadata is organised and captured, review the example study and the prefilled metadata spreadsheet below.
 
 
-### 2.1 Example study and metadata organisation
+### i. Example study and metadata organisation
 
 In the diagram below, we have shown an example of the experiment design for a MorPhiC study.
 
@@ -78,24 +78,29 @@ The `differentiated cell line`  then undergoes transcriptomics profiling (`Libra
 
 The metadata for the above study is captured in this [example spreadsheet](Morphic_metadata_spreadsheet_prefilled.xlsx).
 
-The spreadsheet, along with the data files, makes up the dataset uploaded to your folder.
+The spreadsheet, along with the data files up the dataset uploaded to your folder (Step 4).
 
 >As this is the initial version of our metadata standard and spreadsheet, we welcome all feedback from DPCs on required metadata and organisation. Please reach out to [helpdesk@morphic.bio](mailto:helpdesk@morphic.bio) or on the dedicated [Slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7) with feedback on how well we capture your studies.
 
+## 3. Share the protocols
 
-## Upload the dataset
+You must complete the Protocols tab in the [Morphic studies list](https://docs.google.com/spreadsheets/d/1rrnZigsSrMFKggM3KytHlRc80GtAV6kvZUqPGvrUw5w/edit#gid=0). 
+* When [protocols.io](https://www.protocols.io/) DOI is not available, the protocol documents should be uploaded to the individual folder under [DPC Protocols](https://drive.google.com/drive/folders/1Nv3R-RgiQOc7OyyX6we8UwDPb-J3ofrS) in Google Drive. Please see _Example_EBI_ rows in this tab, as well as the [Example_EBI](https://drive.google.com/drive/folders/16rfA8cYOzijYO05kY81NAvOmd5FSxcPs) folder for reference.
+* The PROTOCOL NAME entered in Protocols tab of [Morphic studies list](https://docs.google.com/spreadsheets/d/1rrnZigsSrMFKggM3KytHlRc80GtAV6kvZUqPGvrUw5w/edit#gid=0) must match the name of the associated protocol document submitted to the [DPC Protocols](https://drive.google.com/drive/folders/1Nv3R-RgiQOc7OyyX6we8UwDPb-J3ofrS).
 
-To upload your dataset, you will need the morphic-util command-line tool.
+## 4. Upload the dataset
 
-You will use the  user credentials and an upload area set up from Step 1. Follow the morphic-util [Dataset upload instructions](How-to-upload-data-using-morphic-util) to upload:
+To upload your dataset, you will need the `morphic-util` command-line tool.
 
-* Your data files
+You will use the user credentials and an upload area set up from Step 1. Follow the `morphic-util` [Dataset upload instructions](How-to-upload-data-using-morphic-util) to upload:
+
 * A filled out metadata spreadsheet
-* Any relevant protocols you have used
+* Your data files
 
 
 
-## Feedback on the process
+
+## 5. Feedback on the process
 
 As this is the initial version of our Data Contribution Service, we welcome all feedback from DPCs on the process. Please reach out to [helpdesk@morphic.bio](mailto:helpdesk@morphic.bio) or on the dedicated [Slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7) with feedback.
 
