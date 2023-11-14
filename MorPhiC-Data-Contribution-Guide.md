@@ -1,9 +1,9 @@
 1. [Register your study](#1-register-your-study)
 2. [Fill out metadata spreadsheet](#2-fill-out-metadata-spreadsheet)
-   1. [Example study and metadata](#21-example-study-and-metadata-organisation)
+   1. [Example study and metadata](#i-example-study-and-metadata-organisation)
 3. [Share the protocols](#3-share-the-protocols) 
-4. [Upload the dataset](#upload-the-dataset)
-5. [Feedback on the process](#feedback-on-the-process)
+4. [Upload the dataset](#4-upload-the-dataset)
+5. [Feedback on the process](#5-feedback-on-the-process)
 
 ## 1. Register your study now
 
@@ -78,7 +78,7 @@ The `differentiated cell line`  then undergoes transcriptomics profiling (`Libra
 
 The metadata for the above study is captured in this [example spreadsheet](Morphic_metadata_spreadsheet_prefilled.xlsx).
 
-The spreadsheet, along with the data files up the dataset uploaded to your folder (Step 4).
+This spreadsheet, together with the data files will form a dataset, to be uploaded to your folder.
 
 >As this is the initial version of our metadata standard and spreadsheet, we welcome all feedback from DPCs on required metadata and organisation. Please reach out to [helpdesk@morphic.bio](mailto:helpdesk@morphic.bio) or on the dedicated [Slack channel](https://morphicconsortium.slack.com/archives/C05HVCSU8F7) with feedback on how well we capture your studies.
 
