@@ -6,7 +6,7 @@
 
 ## 1. Setup AWS CLI
 
-Windows
+### Windows
 
 **1. Install AWS CLI**
 
@@ -24,9 +24,7 @@ This should display the installed version of the AWS CLI, confirming that the in
 
 **3. Configure AWS CLI**
 
-After installing the AWS CLI, you need to configure it with your AWS access key, secret key, default region, and output format.
-
-Open a Command Prompt or PowerShell window and type:
+After installing the AWS CLI, you need to configure it with your AWS access key, secret key, default region, and output format. Open a Command Prompt or PowerShell window and type:
 
 `aws configure `
 
@@ -37,6 +35,78 @@ Follow the prompts to enter your AWS access key, secret key, default region, and
 To verify that the AWS CLI is configured correctly, you can use the following command:
 
 `aws s3 ls s3://morphic-bio-data-release`
+This command lists the content of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
+
+### Linux
+
+**1. Install AWS CLI**
+
+The installation method may vary depending on your Linux distribution. Here are commands for some popular package managers:
+
+For Debian/Ubuntu: `sudo apt-get update sudo apt-get install awscli`
+
+For Red Hat/Fedora: `sudo yum install aws-cli`
+
+For other distributions or to install using `Python pip`, you can follow the instructions on the official AWS CLI website: AWS CLI Installation - Linux
+
+**2. Check if AWS CLI is Installed**
+
+Open a terminal and type the following command to verify that the AWS CLI has been installed:
+
+`aws --version`
+
+This should display the installed version of the AWS CLI, confirming that the installation was successful.
+
+**3. Configure AWS CLI**
+
+After installing the AWS CLI, you need to configure it with your AWS access key, secret key, default region, and output format. In the terminal, type:
+
+`aws configure`
+
+Follow the prompts to enter your AWS access key, secret key, default region, and output format. These credentials should have the necessary permissions to access the AWS services you plan to interact with.
+
+**4. Verify Configuration**
+
+To verify that the AWS CLI is configured correctly, you can use the following command:
+
+`aws s3 ls s3://morphic-bio-data-release`
+
+This command lists the contents of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
+
+### Mac
+
+**1. Install AWS CLI**
+
+You can install the AWS CLI on macOS using the Homebrew package manager. Open the Terminal and run the following commands:
+
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" brew install awscli` 
+
+Alternatively, you can install it using Python pip:
+`sudo pip3 install awscli `
+
+**2. Check if AWS CLI is Installed**
+
+Open a terminal and type the following command to verify that the AWS CLI has been installed:
+
+`aws --version` 
+
+This should display the installed version of the AWS CLI, confirming that the installation was successful.
+
+**3. Configure AWS CLI**
+
+After installing the AWS CLI, you need to configure it with your AWS access key, secret key, default region, and output format. In the terminal, type:
+
+`aws configure`
+
+Follow the prompts to enter your AWS access key, secret key, default region, and output format. These credentials should have the necessary permissions to access the AWS services you plan to interact with.
+
+**4. Verify Configuration**
+
+To verify that the AWS CLI is configured correctly, you can use the following command:
+
+`aws s3 ls s3://morphic-bio-data-release`
+
+This command lists the content of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
 
 ## 2. Configure
 
@@ -52,6 +122,17 @@ To verify that the AWS CLI is configured correctly, you can use the following co
 List objects in the bucket
 
 `aws s3 ls s3://morphic-bio-data-release`
+
+## 4. Download an object from the bucket to home directory
+
+Syntax:
+
+`aws s3 cp <s3_source_folder> <local_target_folder>`
+
+Example command:
+
+`aws s3 cp s3://morphic-bio-data-release/December-2023/JAX_RNAseq_ExtraEmbryonic/source/WT_3__Normoxia_GT23-11290_GGACTTGG-CGTCTGCG_S36_L001_R2_001.fastq.gz ./mnt/c/users/dgupta`
+
 
 
 
