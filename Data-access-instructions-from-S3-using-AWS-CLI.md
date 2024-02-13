@@ -6,6 +6,7 @@
 3. [List objects in the S3 bucket](#3-list-objects-in-the-s3-bucket)
 4. [Download an object from the S3 bucket to home directory](#4-download-an-object-from-the-S3-bucket-to-home-directory)
 
+
 ## Setup AWS CLI
 
 ###  Windows
@@ -129,7 +130,7 @@ This command lists the content of the S3 buckets you have access to, helping con
 
 
 
-## Download an object from the bucket to home directory
+## Download an object from the S3 bucket to home directory
 
 Syntax: 
 
