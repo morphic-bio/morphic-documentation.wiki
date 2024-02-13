@@ -112,6 +112,7 @@ To verify that the AWS CLI is configured correctly, you can use the following co
 
 This command lists the content of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
 
+
 ## Configure
 
 1. `aws configure`
@@ -121,9 +122,12 @@ This command lists the content of the S3 buckets you have access to, helping con
 5. Enter data format -> json.
 6. Test -> `aws s3 ls s3://morphic-bio-data-release`
 
+
 ## List objects in the S3 bucket
 
 `aws s3 ls s3://morphic-bio-data-release`
+
+
 
 ## Download an object from the bucket to home directory
 
