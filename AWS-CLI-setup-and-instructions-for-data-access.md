@@ -1,10 +1,10 @@
 1. [Setup AWS CLI](#1-setup-aws-cli)
 
-    * [Windows](#-windows)
+    * [Windows](#windows)
 
-    * [Linux](#-linux)
+    * [Linux](#linux)
 
-    * [Mac](#-mac)
+    * [MacOS](#mac)
 
 2. [Configure](#2-configure)
 3. [List objects in the S3 bucket](#3-list-objects-in-the-s3-bucket)
@@ -17,7 +17,7 @@
 
 **1. Install AWS CLI**
 
-Download the AWS CLI installer for Windows from the official AWS CLI website: AWS CLI Installation - Windows
+Download the AWS CLI installer for Windows from the official AWS CLI website: [AWS CLI install and update instructions - Windows](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions)
 
 Run the downloaded installer and follow the installation wizard.
 
@@ -54,7 +54,7 @@ For Debian/Ubuntu: `sudo apt-get update sudo apt-get install awscli`
 
 For Red Hat/Fedora: `sudo yum install aws-cli`
 
-For other distributions or to install using `Python pip`, you can follow the instructions on the official AWS CLI website: AWS CLI Installation - Linux
+For other distributions or to install using `Python pip`, you can follow the instructions on the official AWS CLI website: [AWS CLI install and update instructions - Linux](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions)
 
 **2. Check if AWS CLI is Installed**
 
@@ -80,7 +80,7 @@ To verify that the AWS CLI is configured correctly, you can use the following co
 
 This command lists the contents of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
 
-### Mac
+### MacOS
 
 **1. Install AWS CLI**
 
