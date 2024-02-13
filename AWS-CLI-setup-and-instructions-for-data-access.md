@@ -4,7 +4,7 @@
 4. [Download an object from the bucket to home directory](#4-download-an-object-from-the-bucket-to-home-directory)
 
 
-**1. Setup AWS CLI**
+## 1. Setup AWS CLI
 
 Windows
 
