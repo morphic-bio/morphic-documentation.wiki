@@ -1,7 +1,7 @@
 1. [Setup AWS CLI](#1-setup-aws-cli)
 2. [Configure](#2-configure)
-3. [List objects in the bucket](#3-list-objects-in-the-bucket)
-4. [Download an object from the bucket to home directory](#4-download-an-object-from-the-bucket-to-home-directory)
+3. [List objects in the S3 bucket](#3-list-objects-in-the-bucket)
+4. [Download an object from the S3 bucket to home directory](#4-download-an-object-from-the-bucket-to-home-directory)
 
 
 ## 1. Setup AWS CLI
@@ -117,13 +117,13 @@ This command lists the content of the S3 buckets you have access to, helping con
 5. Enter data format -> json.
 6. Test -> `aws s3 ls s3://morphic-bio-data-release`
 
-## 3. Configure
+## 3. List objects in the S3 bucket
 
 List objects in the bucket
 
 `aws s3 ls s3://morphic-bio-data-release`
 
-## 4. Download an object from the bucket to home directory
+## 4. Download an object from the S3 bucket to home directory
 
 Syntax:
 
