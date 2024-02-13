@@ -4,8 +4,7 @@
    * [MacOS](#macos)
 2. [Configure](#2-configure)
 3. [List objects in the S3 bucket](#3-list-objects-in-the-s3-bucket)
-4. [Download an object from the S3 bucket to home directory](#4-download-an-object-from-the-S3-bucket-to-home-directory)
-
+4. [Download an object from the S3 bucket to home directory](#4-download-an-object-from-the-s3-bucket-to-home-directory)
 
 ## Setup AWS CLI
 
@@ -113,7 +112,6 @@ To verify that the AWS CLI is configured correctly, you can use the following co
 
 This command lists the content of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
 
-
 ## Configure
 
 1. `aws configure`
@@ -127,7 +125,6 @@ This command lists the content of the S3 buckets you have access to, helping con
 ## List objects in the S3 bucket
 
 `aws s3 ls s3://morphic-bio-data-release`
-
 
 
 ## Download an object from the S3 bucket to home directory
