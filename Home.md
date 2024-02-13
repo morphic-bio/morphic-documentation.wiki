@@ -1,5 +1,8 @@
 Welcome to the morphic-documentation repo!
 
-[[Contributor guides]] - Guides for those wanting to contribute to MorPhic.
+[[Contributor guides]] - Guides for those wanting to contribute to MorPhiC.
 
-[[Administrator guides]] - Guides for those administrating data contributions to MorPhic.
+[[Administrator guides]] - Guides for those administrating data contributions to MorPhiC.
+
+[[Data release and access]] - Guides for MorPhiC members interested in accessing data from S3.
+
