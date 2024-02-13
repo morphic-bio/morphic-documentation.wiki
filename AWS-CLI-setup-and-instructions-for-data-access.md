@@ -42,6 +42,7 @@ Follow the prompts to enter your AWS access key, secret key, default region, and
 To verify that the AWS CLI is configured correctly, you can use the following command:
 
 `aws s3 ls s3://morphic-bio-data-release`
+
 This command lists the content of the S3 buckets you have access to, helping confirm that your AWS CLI setup is working.
 
 ### Linux
