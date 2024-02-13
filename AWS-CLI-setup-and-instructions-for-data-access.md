@@ -4,7 +4,7 @@
 
     * [Linux](#linux)
 
-    * [MacOS](#mac)
+    * [MacOS](#macos)
 
 2. [Configure](#2-configure)
 3. [List objects in the S3 bucket](#3-list-objects-in-the-s3-bucket)
