@@ -38,3 +38,20 @@ To verify that the AWS CLI is configured correctly, you can use the following co
 
 `aws s3 ls s3://morphic-bio-data-release`
 
+## 2. Configure
+
+1. `aws configure`
+2. Enter the provided access key when prompted.
+3. Enter the provided secret key when prompted.
+4. Enter default region –> eu-west-2.
+5. Enter data format -> json.
+6. Test -> `aws s3 ls s3://morphic-bio-data-release`
+
+## 3. Configure
+
+List objects in the bucket
+
+`aws s3 ls s3://morphic-bio-data-release`
+
+
+
