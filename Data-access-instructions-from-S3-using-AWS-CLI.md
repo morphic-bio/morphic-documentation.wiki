@@ -1,10 +1,10 @@
-1. [Install AWS CLI](#1-install-aws-cli)
+1. [Install AWS CLI](#install-aws-cli)
    * [Windows](#windows)
    * [Linux](#linux)
    * [MacOS](#macos)
-2. [Configure](#2-configure-and-test)
-3. [List objects in the S3 bucket](#3-list-objects-in-the-s3-bucket)
-4. [Download an object from the S3 bucket to home directory](#4-download-an-object-from-the-s3-bucket-to-home-directory)
+2. [Configure](#configure-and-test)
+3. [List objects in the S3 bucket](#list-objects-in-the-s3-bucket)
+4. [Download an object from the S3 bucket to home directory](#download-an-object-from-the-s3-bucket-to-home-directory)
 
 ## Install AWS CLI
 
