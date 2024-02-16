@@ -8,3 +8,5 @@ Welcome to the morphic-documentation repo!
 
 [[test guide]] - this is guide
 
+[[test]] - previous guide
+
