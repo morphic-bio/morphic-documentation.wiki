@@ -6,5 +6,5 @@ Welcome to the morphic-documentation repo!
 
 [[Data release and access guide]] - Guides for MorPhiC members interested in accessing data from S3.
 
-[[test]] - this is guide
+[[test guide]] - this is guide
 
