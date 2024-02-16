@@ -1,3 +1,3 @@
 this is first page
 
-* test guide for external users
+* [[test guide for external users]]
