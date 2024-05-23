@@ -189,12 +189,12 @@ This should look something like:
 
 ```
 morphic-util list
-wgs_1/sample1_R1.fastq.gz
-wgs_1/sample1_R2.fastq.gz
-wgs_1/sample2_R1.fastq.gz
-wgs_1/sample2_R2.fastq.gz
-wgs_1/dissociation protocol.pdf
-wgs_1/enrichment protocol.pdf
+664f20265a564312eb47817b/sample1_R1.fastq.gz
+664f20265a564312eb47817b/sample1_R2.fastq.gz
+664f20265a564312eb47817b/sample2_R1.fastq.gz
+664f20265a564312eb47817b/sample2_R2.fastq.gz
+664f20265a564312eb47817b/dissociation protocol.pdf
+664f20265a564312eb47817b/enrichment protocol.pdf
 ```
 
 By default the upload command won't upload files that have the same name as files already present in the upload area. If you do need to overwrite an uploaded file with a file of the same name, you will need to use the `-o` flag. For example:
