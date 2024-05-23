@@ -70,11 +70,11 @@ $ morphic-util config myUserName my#Pass#12345
 Credentials saved.
 Valid credentials
 ```
-## Submit your study metadata
+## Submit your metadata
 You can prepare your study metadata file in tsv, csv or json format. An example tsv
 file will look similar to [this file](./test_study.tsv)
 
-### Submit your study metadata
+### Register your study metadata
 #### Request
 ```
 morphic-util submit --type study --file <local_path_to_your_study_metadata_file>
@@ -85,7 +85,7 @@ keep a note of your study ID as you will need it in your next step
 ```
 Study created successfully: 664f1ef55a564312eb478177
 ```
-### Creating your dataset
+### Register your dataset
 #### Request
 A dataset doesn't need any metadata but if you want to provide metadata 
 you can do so using the --file option and mentioning a file path
