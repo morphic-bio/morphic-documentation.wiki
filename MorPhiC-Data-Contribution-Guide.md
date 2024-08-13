@@ -20,7 +20,7 @@ A dataset upload area will be created for you, and we will send out login detail
 
 In addition to uploading the dataset generated from your study, you are required to supply experimental metadata and protocols.
 
-A [metadata spreadsheet template](MVP_Morphic_metadata_spreadsheet.xlsx) is available to download and needs to be populated with metadata about your dataset.
+A [metadata spreadsheet template](https://github.com/user-attachments/files/16597187/DPC_Metadata_template_v2_JULY2024.xlsx) is available to download and needs to be populated with metadata about your dataset.
 
 The spreadsheet is designed to capture information at the level of:
 * Cell line
